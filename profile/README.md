@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://thebytearray.org">
-    <img src="./assets/hero.svg" alt="The Byte Array — Offline Android apps & open-source tools. Your files never leave your phone." width="100%">
+    <img src="./assets/hero.png" alt="The Byte Array: Offline Android apps & open-source tools. Your files never leave your phone." width="100%">
   </a>
 </p>
 
@@ -19,13 +19,13 @@
 <br>
 
 <p align="center">
-  <img src="./assets/feature-on-device.svg" alt="100% on-device" width="32%">
-  <img src="./assets/feature-no-ads.svg" alt="No ads. No tracking." width="32%">
-  <img src="./assets/feature-open-source.svg" alt="Open source at heart" width="32%">
+  <img src="./assets/feature-on-device.png" alt="100% on-device" width="32%">
+  <img src="./assets/feature-no-ads.png" alt="No ads. No tracking." width="32%">
+  <img src="./assets/feature-open-source.png" alt="Open source at heart" width="32%">
 </p>
 
 <p align="center">
-  <img src="./assets/apps.svg" alt="Our apps: Convertit and Convertit Pro" width="100%">
+  <img src="./assets/apps.png" alt="Our apps: Convertit and Convertit Pro" width="100%">
 </p>
 
 <p align="center">
@@ -35,6 +35,6 @@
 
 <p align="center">
   <a href="https://thebytearray.org">
-    <img src="./assets/footer.svg" alt="No BS. Straight to the point." width="100%">
+    <img src="./assets/footer.png" alt="No BS. Straight to the point." width="100%">
   </a>
 </p>
